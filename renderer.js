@@ -132,7 +132,7 @@ function initTabs() {
 initTabs();
 
 // Config Cache
-let globalConfig = { token: null, user: null, openaiKey: null, refreshInterval: 3600, openaiKey: '' };
+let globalConfig = { token: null, user: null, openaiKey: null, refreshInterval: 3600 };
 
 ipcRenderer.invoke('get-redmine-config').then(config => {
     if (config) {

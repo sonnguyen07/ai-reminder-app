@@ -127,11 +127,11 @@
             Chọn khoảng thời gian để AI nhắc nhở công việc
         </div>
 
-        <!-- <label for="openaiKey" style="margin-top: 15px;">OpenAI API Key (Optional)</label>
+        <label for="openaiKey" style="margin-top: 15px;">OpenAI API Key (Optional)</label>
         <input type="password" id="openaiKey" placeholder="sk-...">
         <div style="margin-top: 5px; font-size: 12px; color: #666;">
             Để AI tạo các thông báo sáng tạo hơn.
-        </div> -->
+        </div>
 
         <div id="status"></div>
 
@@ -174,7 +174,7 @@
         async function validateAndSave() {
             const token = tokenInput.value.trim();
             const refreshInterval = parseInt(refreshInput.value, 10) || 3600;
-            const openaiKey = ''; // Removed hardcoded key
+            const openaiKey = openaiKeyInput.value.trim();
 
             let configToSave = {
                 token: token,
