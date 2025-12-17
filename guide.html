@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOY Reminder - Hướng dẫn sử dụng</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            padding: 20px;
+            background-color: #f0f0f0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #555;
+            margin-top: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        code {
+            background-color: #e9ecef;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+
+        .note {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Hướng dẫn sử dụng JOY Reminder</h2>
+
+    <h3>1. Cấu hình Redmine</h3>
+    <ul>
+        <li>Truy cập <strong>Settings</strong> (Cài đặt) từ menu chuột phải hoặc biểu tượng bánh răng.</li>
+        <li>Nhập <strong>API Access Token</strong> của bạn. Bạn có thể lấy token này tại trang Redmine:
+            <code>My Account > API Access Keys</code>.
+        </li>
+        <li>Chọn khoảng thời gian nhắc nhở (1, 2, 3 hoặc 4 giờ).</li>
+        <li>Nhấn <strong>Save</strong> để lưu cấu hình.</li>
+    </ul>
+
+    <h3>2. Quản lý công việc (Todo List)</h3>
+    <ul>
+        <li><strong>Thêm công việc:</strong> Nhấn nút <strong>+</strong> để thêm công việc mới. Bạn có thể nhập tên công
+            việc hoặc dán link Redmine issue.</li>
+        <li><strong>Hoàn thành công việc:</strong> Tích vào ô vuông bên cạnh công việc để đánh dấu hoàn thành.
+            <ul>
+                <li>Với task Redmine: Hệ thống sẽ tự động cập nhật trạng thái trên Redmine và log time (nếu được cấu
+                    hình).</li>
+                <li>Với task thường: Công việc sẽ được lưu vào danh sách "Đã xong".</li>
+            </ul>
+        </li>
+        <li><strong>Khôi phục công việc:</strong> Nhấn vào nút quay lại (icon xoay) ở danh sách "Đã xong" để mở lại công
+            việc.</li>
+    </ul>
+
+    <div class="note">
+        <strong>Lưu ý:</strong> Ứng dụng sẽ tự động thu gọn khi bạn không tương tác để tiết kiệm không gian màn hình.
+    </div>
+</body>
+
+</html>

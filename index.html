@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOY Reminder</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="app-container">
+        <div id="character-container" class="state-idle">
+            <img id="character-img" src="assets/ai_character_talk.png" alt="AI Character">
+            <div id="speech-bubble" class="hidden">
+                <p id="bubble-text">Hello! I am your AI companion.</p>
+            </div>
+        </div>
+        <div id="reload-btn" title="Reload Tasks"><i class="fa-solid fa-rotate-right"></i></div>
+        <div id="settings-btn" title="Settings"><i class="fa-solid fa-gear"></i></div>
+
+        <div id="task-panel" class="hidden collapsed">
+            <span id="collapsed-badge" class="badge">0</span>
+            <div id="tab-header">
+                <div class="tab-group">
+                    <button class="tab-btn active" data-tab="pending" style="width: 100%; border-radius: 6px;">
+                        Danh sách công việc <span id="todo-badge" class="badge hidden">0</span>
+                    </button>
+                </div>
+                <button id="add-task-btn" title="Add Task">+</button>
+            </div>
+
+            <div id="day-tabs" class="day-tabs-scroll">
+                <!-- Day buttons will be injected here -->
+            </div>
+
+            <div id="pending-tab-content" class="tab-content active">
+                <div id="todo-items"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Task Modal -->
+    <div id="add-task-modal" class="hidden">
+        <div class="modal-content">
+            <h3>Thêm công việc</h3>
+            <div class="form-group">
+                <label for="new-task-subject">Công việc:</label>
+                <input type="text" id="new-task-subject" placeholder="Nhập tên công việc">
+            </div>
+            <div class="form-group">
+                <label for="new-task-url">URL (Gợi nhớ):</label>
+                <input type="text" id="new-task-url" placeholder="https://redmine.famishare.jp/issues/...">
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-add-task-btn" class="btn-secondary">Cancel</button>
+                <button id="save-task-btn" class="btn-primary">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Log Time Modal -->
+    <div id="log-time-modal" class="hidden">
+        <div class="modal-content">
+            <h3>Log Time</h3>
+            <div class="form-group">
+                <label for="log-hours">Số giờ:</label>
+                <input type="number" id="log-hours" step="0.25" min="0" value="">
+            </div>
+            <div class="form-group">
+                <label for="log-activity">Activity:</label>
+                <select id="log-activity"></select>
+            </div>
+            <div class="form-group">
+                <label for="log-comment">Ghi chú:</label>
+                <input type="text" id="log-comment" placeholder="Optional comment">
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-log-btn" class="btn-secondary">Cancel</button>
+                <button id="confirm-log-btn" class="btn-primary">Done</button>
+            </div>
+        </div>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+
+</html>
